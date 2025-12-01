@@ -1,0 +1,4 @@
+This project presents an end-to-end analysis of road accident data using Microsoft Excel. 
+The goal is to transform raw accident records into meaningful insights and create an interactive dashboard that highlights critical accident trends, severity patterns, and contributing factors.
+
+The dashboard allows users to explore accidents based on time, severity, location, vehicle type, weather conditions, and road class.
